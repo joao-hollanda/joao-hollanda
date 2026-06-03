@@ -19,6 +19,24 @@
 
 ---
 
+## 👾 &nbsp;`~/whoami`
+
+```bash
+$ cat about.txt
+```
+
+> **18 anos**, 1º período de **Ciência da Computação** na **Unifal** (Alfenas/MG)  
+> Full Stack: **C# · .NET · React · PostgreSQL**, com a IA da **Groq** no backend  
+> **Monitor de programação** e **Desenvolvedor Fullstack**  
+> Construindo a **Learnly**, minha EdTech de preparação pro ENEM 🎓  
+> Interesses: **IA aplicada, segurança e arquitetura**
+
+> `código limpo > código esperto` &nbsp;·&nbsp; `segurança não é opcional` &nbsp;·&nbsp; `produto > stack`
+
+<br/>
+
+---
+
 ## 🚀 &nbsp;`~/learnly` — flagship product
 
 <table>
@@ -91,7 +109,22 @@ $ curl -s learnly/status
 
 ---
 
-## 🛠 `~/stack`
+## 📌 &nbsp;`~/now`
+
+```bash
+$ tail -f focus.log
+```
+
+- 🎓 &nbsp;**Learnly** em pré-produção — load test com **k6** e piloto de deploy em escola
+- 🌐 &nbsp;**[hollanda.dev](https://www.hollanda.dev)** — landing page interativa
+- 🤖 &nbsp;**tool calling** no chatbot MentorIA + experimentos de inferência local com **Ollama**
+- 📚 &nbsp;1º período de CC — álgebra linear, C++ e Linux/Shell na veia
+
+<br/>
+
+---
+
+## 🛠 &nbsp;`~/stack`
 
 <div align="center">
 
@@ -109,7 +142,7 @@ $ curl -s learnly/status
 
 ---
 
-## 📊 `~/stats`
+## 📊 &nbsp;`~/stats`
 
 <div align="center">
 
@@ -124,11 +157,17 @@ $ curl -s learnly/status
 
 </div>
 
+<div align="center">
+
+[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=joao-hollanda&bg_color=0d1117&color=00FF88&line=00CFFF&point=FF6E96&area=true&hide_border=true)](https://github.com/joao-hollanda)
+
+</div>
+
 <br/>
 
 ---
 
-## 📡 `~/contact`
+## 📡 &nbsp;`~/contact`
 
 <div align="center">
 
