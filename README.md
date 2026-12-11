@@ -25,7 +25,7 @@
 $ cat about.txt
 ```
 
-> **18 anos**, 1º período de **Ciência da Computação** na **Unifal** (Alfenas/MG)  
+> **19 anos**, 2º período de **Ciência da Computação** na **Unifal** (Alfenas/MG)  
 > Full Stack: **C# · .NET · React · PostgreSQL**, com a IA da **Groq** no backend  
 > **Monitor de programação** e **Desenvolvedor Fullstack**  
 > Construindo a **Learnly**, minha EdTech de preparação pro ENEM 🎓  
